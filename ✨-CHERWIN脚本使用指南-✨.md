@@ -37,6 +37,19 @@
 
 ***
 
+## 🔥 伊利系列小程序（包含：甄稀冰淇淋，金典SATINE、活力伊利） YLXL.py
+- ✔ 支持一对一推送。
+- 🎉 功能：签到
+- ⚙️ 抓包步骤：
+  1. 打开小程序
+  2. 授权登陆
+  3. 打开抓包工具
+  4. 抓msmarket.msx.digitalyili.com
+  5. 请求头access-token值
+  6. 多账号#或&分割
+
+- 提交示例：wTUhu5IlL9uQDRelKgMRbao2bxii+O8+4FffOnxxxxxxx@UID_xxxxxxx
+
 ## 🔥 鸿星尔克官方会员中心小程序 HXEK.py
 - ✔ 支持一对一推送。
 - 🎉 功能：签到
