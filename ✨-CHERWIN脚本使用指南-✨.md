@@ -37,6 +37,35 @@
 
 ***
 
+## 🔥 鸿星尔克官方会员中心小程序 HXEK.py
+- ✔ 支持一对一推送。
+- 🎉 功能：签到
+- ⚙️ 抓包步骤：
+  1. 打开鸿星尔克官方会员中心小程序
+  2. 授权登陆
+  3. 打开抓包工具
+  4. 抓hope.demogic.com
+  5. 请求头memberId@enterpriseId值
+  6. 多账号#或&分割
+
+- 提交示例：ff80808xxxxxxxx@ff8080817xxxxxxx@UID_xxxxxxx
+
+## 🔥 999会员中心小程序 JJJHYZX.py
+- ✔ 支持一对一推送。
+- 🎉 功能：早起打卡 每天8杯水 运动15分钟 早睡打卡
+- 💬 小程序邀请码(请走作者邀请码支持开发，谢谢！)
+<img width="150" src="https://github.com/CHERWING/CHERWIN_SCRIPTS/assets/160421895/6dbacc8f-1c1a-47cf-9760-327385e85a0f">
+
+- ⚙️ 抓包步骤：
+  1. 打开999会员中心小程序
+  2. 授权登陆
+  3. 打开抓包工具
+  4. 抓mc.999.com.cn
+  5. 请求头Authorization值
+  6. 多账号#或&分割
+
+- 提交示例：Authorization@UID_xxxxxxx
+
 ## 🔥 宽哥之家小程序 KGZJ.py
 - ✔ 支持一对一推送。
 - 🎉 功能：积分签到、社区互动
