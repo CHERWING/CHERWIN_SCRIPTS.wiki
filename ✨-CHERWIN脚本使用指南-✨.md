@@ -37,6 +37,32 @@
 
 ***
 
+## 🔥 统一快乐星球小程序 TYKLXQ.py
+- ✔ 支持一对一推送。
+- 🎉 功能：签到 转盘、集卡、消消乐游戏
+- ⚙️ 抓包步骤：
+  1. 打开小程序
+  2. 授权登陆
+  3. 打开抓包工具
+  4. 抓xapi.weimob.com
+  5. 请求头X-WX-Token值
+  6. 多账号#或&分割
+
+- 提交示例：8c8ff04e4f53c213faesxxxxxxxxxxxxxxxxxxxxxxxxxx@UID_xxxxxxx
+
+## 🔥 hotwind热风微商城小程序 RFWSC.py
+- ✔ 支持一对一推送。
+- 🎉 功能：签到
+- ⚙️ 抓包步骤：
+  1. 打开小程序
+  2. 授权登陆
+  3. 打开抓包工具
+  4. 抓xapi.weimob.com
+  5. 请求头X-WX-Token值
+  6. 多账号#或&分割
+
+- 提交示例：8c8ff04e4f53c213faesxxxxxxxxxxxxxxxxxxxxxxxxxx@UID_xxxxxxx
+
 ## 🔥 伊利系列小程序（包含：甄稀冰淇淋，金典SATINE、活力伊利） YLXL.py
 - ✔ 支持一对一推送。
 - 🎉 功能：签到
