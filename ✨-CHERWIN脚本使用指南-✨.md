@@ -50,6 +50,19 @@
 
 - 提交示例：8c8ff04e4f53c213faesxxxxxxxxxxxxxxxxxxxxxxxxxx@UID_xxxxxxx
 
+## 🔥 老板电器服务微商城小程序 LBDQ.py
+- ✔ 支持一对一推送。
+- 🎉 功能：积分签到 浏览商品 浏览文章
+- ⚙️ 抓包步骤：
+  1. 打开小程序
+  2. 授权登陆
+  3. 打开抓包工具
+  4. 抓vip.foxech.com
+  5. 请求body的openid值
+  6. 多账号#或&分割
+
+- 提交示例：oZXiL5b-xxxxxxxxxxxxx@UID_xxxxxxx
+
 ## 🔥 hotwind热风微商城小程序 RFWSC.py
 - ✔ 支持一对一推送。
 - 🎉 功能：签到
