@@ -37,18 +37,18 @@
 
 ***
 
-## 🔥 统一快乐星球小程序 TYKLXQ.py
+## 🔥 新增 春茧未来荟小程序 CJWLH.py
 - ✔ 支持一对一推送。
-- 🎉 功能：签到 转盘、集卡、消消乐游戏
+- 🎉 功能：积分签到
 - ⚙️ 抓包步骤：
   1. 打开小程序
   2. 授权登陆
   3. 打开抓包工具
-  4. 抓xapi.weimob.com
-  5. 请求头X-WX-Token值
+  4. 抓program.springcocoon.com请求头
+  5. X-XSRF-TOKEN@Cookie值
   6. 多账号#或&分割
 
-- 提交示例：8c8ff04e4f53c213faesxxxxxxxxxxxxxxxxxxxxxxxxxx@UID_xxxxxxx
+- 提交示例：ZMPwg2nr-kMV0HQMTNtmxxxxxxxxxxxxxxxxxxxxxxxxx@ASP.NET_SessionId=l2cxxxxxxxxxxx
 
 ## 🔥 老板电器服务微商城小程序 LBDQ.py
 - ✔ 支持一对一推送。
@@ -62,6 +62,19 @@
   6. 多账号#或&分割
 
 - 提交示例：oZXiL5b-xxxxxxxxxxxxx@UID_xxxxxxx
+
+## 🔥 统一快乐星球小程序 TYKLXQ.py
+- ✔ 支持一对一推送。
+- 🎉 功能：签到 转盘、集卡、消消乐游戏
+- ⚙️ 抓包步骤：
+  1. 打开小程序
+  2. 授权登陆
+  3. 打开抓包工具
+  4. 抓xapi.weimob.com
+  5. 请求头X-WX-Token值
+  6. 多账号#或&分割
+
+- 提交示例：8c8ff04e4f53c213faesxxxxxxxxxxxxxxxxxxxxxxxxxx@UID_xxxxxxx
 
 ## 🔥 hotwind热风微商城小程序 RFWSC.py
 - ✔ 支持一对一推送。
