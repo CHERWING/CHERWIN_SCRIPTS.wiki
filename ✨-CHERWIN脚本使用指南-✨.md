@@ -37,6 +37,20 @@
 
 ***
 
+## 🔥 劲友家小程序 JYJ.py
+- ✔ 支持一对一推送。
+- 🎉 功能：积分签到
+- ⚙️ 抓包步骤：
+  1. 打开小程序
+  2. 授权登陆 
+  3. 打开抓包工具
+  4. 找jjw.jingjiu.com请求头
+  5. authorization值
+  6. 多账号#或&分割
+  7. 【需要手动过庄园引导】
+
+- 提交示例：JYJwx eyJ0eXAiOxxxxx@UID_
+
 ## 🔥 新增 春茧未来荟小程序 CJWLH.py
 - ✔ 支持一对一推送。
 - 🎉 功能：积分签到
@@ -48,7 +62,7 @@
   5. X-XSRF-TOKEN@Cookie值
   6. 多账号#或&分割
 
-- 提交示例：ZMPwg2nr-kMV0HQMTNtmxxxxxxxxxxxxxxxxxxxxxxxxx@ASP.NET_SessionId=l2cxxxxxxxxxxx
+- 提交示例：ZMPwg2nr-kMV0HQMTNtmxxxxxxxxxxxxxxxxxxxxxxxxx@ASP.NET_SessionId=l2cxxxxxxxxxxx@UID_
 
 ## 🔥 老板电器服务微商城小程序 LBDQ.py
 - ✔ 支持一对一推送。
